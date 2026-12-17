@@ -1,0 +1,7 @@
+{
+  "schema": "systemdproof.policy.v1",
+  "name": "opaque-user",
+  "process": {
+    "user": "opaque"
+  }
+}

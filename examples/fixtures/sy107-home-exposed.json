@@ -1,0 +1,7 @@
+{
+  "schema": "systemdproof.policy.v1",
+  "name": "sy107-home-exposed",
+  "filesystem": {
+    "protectHome": "no"
+  }
+}

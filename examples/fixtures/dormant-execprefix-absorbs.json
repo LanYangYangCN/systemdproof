@@ -1,0 +1,13 @@
+{
+  "schema": "systemdproof.policy.v1",
+  "name": "dormant-execprefix-absorbs",
+  "process": {
+    "user": "root"
+  },
+  "filesystem": {
+    "protectHome": "no"
+  },
+  "execution": {
+    "execPrefix": "privilege"
+  }
+}

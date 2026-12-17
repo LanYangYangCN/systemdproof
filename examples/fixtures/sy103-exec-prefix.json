@@ -1,0 +1,7 @@
+{
+  "schema": "systemdproof.policy.v1",
+  "name": "sy103-exec-prefix",
+  "execution": {
+    "execPrefix": "privilege"
+  }
+}

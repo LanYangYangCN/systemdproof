@@ -1,0 +1,7 @@
+{
+  "schema": "systemdproof.policy.v1",
+  "name": "sy108-shared-tmp",
+  "filesystem": {
+    "privateTmp": "disabled"
+  }
+}

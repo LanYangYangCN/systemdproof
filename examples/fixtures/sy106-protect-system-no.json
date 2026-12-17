@@ -1,0 +1,7 @@
+{
+  "schema": "systemdproof.policy.v1",
+  "name": "sy106-protect-system-no",
+  "filesystem": {
+    "protectSystem": "no"
+  }
+}

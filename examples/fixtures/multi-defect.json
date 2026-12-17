@@ -1,0 +1,12 @@
+{
+  "schema": "systemdproof.policy.v1",
+  "name": "multi-defect",
+  "process": {
+    "user": "root",
+    "noNewPrivileges": "disabled"
+  },
+  "filesystem": {
+    "protectHome": "no",
+    "privateTmp": "disabled"
+  }
+}

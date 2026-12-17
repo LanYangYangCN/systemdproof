@@ -1,0 +1,7 @@
+{
+  "schema": "systemdproof.policy.v1",
+  "name": "sy102-no-new-privs-off",
+  "process": {
+    "noNewPrivileges": "disabled"
+  }
+}

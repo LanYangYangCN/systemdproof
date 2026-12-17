@@ -1,0 +1,8 @@
+{
+  "schema": "systemdproof.policy.v1",
+  "name": "opaque-multi",
+  "kernel": {
+    "restrictNamespaces": "opaque",
+    "systemCallFilter": "opaque"
+  }
+}

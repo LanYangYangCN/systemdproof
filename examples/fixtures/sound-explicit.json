@@ -1,0 +1,24 @@
+{
+  "schema": "systemdproof.policy.v1",
+  "name": "sound-explicit",
+  "process": {
+    "user": "dynamic",
+    "noNewPrivileges": "enabled"
+  },
+  "filesystem": {
+    "protectSystem": "strict",
+    "protectHome": "yes",
+    "privateTmp": "enabled",
+    "readWritePaths": "none"
+  },
+  "capabilities": {
+    "boundingSet": "safe"
+  },
+  "kernel": {
+    "restrictNamespaces": "yes",
+    "systemCallFilter": "allowlist"
+  },
+  "execution": {
+    "execPrefix": "none"
+  }
+}

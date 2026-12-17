@@ -1,0 +1,7 @@
+{
+  "schema": "systemdproof.policy.v1",
+  "name": "x",
+  "process": {
+    "noNewPrivileges": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "systemdproof.policy.v1",
+  "name": "all-defects",
+  "process": {
+    "user": "root",
+    "noNewPrivileges": "disabled"
+  },
+  "filesystem": {
+    "protectSystem": "no",
+    "protectHome": "no",
+    "privateTmp": "disabled",
+    "readWritePaths": "system"
+  },
+  "capabilities": {
+    "boundingSet": "dangerous"
+  },
+  "kernel": {
+    "restrictNamespaces": "no",
+    "systemCallFilter": "none"
+  },
+  "execution": {
+    "execPrefix": "none"
+  }
+}

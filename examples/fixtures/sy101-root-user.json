@@ -1,0 +1,7 @@
+{
+  "schema": "systemdproof.policy.v1",
+  "name": "sy101-root-user",
+  "process": {
+    "user": "root"
+  }
+}
